@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <link
+    href="https://cdn.jsdelivr.net/npm/daisyui@5"
+    rel="stylesheet"
+    type="text/css"
+  />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css"
+    rel="stylesheet"
+    type="text/css"
+  />
+  <body>
+    <header>
+      <nav class="fixed w-full p-7 bg-white shadow">
+        <ul class="flex justify-between items-center">
+          <li class="text-2xl">
+            <span class="text-black bg-[#FFE145]">yellow</span> kitchen
+          </li>
+
+          <li class="flex items-center gap-5">
+            <div class="flex items-center gap-1">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+              </svg>
+
+              <p>Log in</p>
+            </div>
+
+            <div class="flex items-center gap-1">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="8" cy="21" r="1" />
+                <circle cx="19" cy="21" r="1" />
+                <path
+                  d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"
+                />
+              </svg>
+
+              <p>0</p>
+            </div>
+
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M4 5h16" />
+              <path d="M4 12h16" />
+              <path d="M4 19h16" />
+            </svg>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="w-[100%] bg-gray-500 h-[1px]"></div>
+
+      <div class="nav2 flex justify-center">
+        <div class="left-nav">
+          <h1 class="text-5xl mt-[150px]">
+            Your Food court <br />
+            at home
+          </h1>
+          <div class="boxes-nav flex items-center pt-20 gap-7">
+            <div
+              class="nav-box w-[150px] h-[110px] border-yellow-300 rounded-sm border-[4px] p-6"
+            >
+              <p class="text-2xl text-center text-black">Delivery</p>
+              <p class="text-[17px] text-center text-gray-700">Order in</p>
+            </div>
+            <div
+              class="nav-box w-[150px] h-[110px] border-yellow-300 rounded-sm border-[4px] p-6"
+            >
+              <p class="text-2xl text-center text-black">Take out</p>
+              <p class="text-[17px] text-center text-gray-700">Grab and go</p>
+            </div>
+          </div>
+        </div>
+        <div class="right-nav">
+          <img src="Photo.png" alt="" />
+        </div>
+      </div>
+      <div class="">
+        <div
+          class="boxes-nav2 flex w-[60%] items-center justify-center gap-20 shadow-xl p-5 ml-10"
+        >
+          <div class="box flex items-center justify-center gap-5">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="28"
+              height="28"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-utensils-crossed-icon lucide-utensils-crossed"
+            >
+              <path
+                d="m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8"
+              />
+              <path
+                d="M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0L15 15Zm0 0 7 7"
+              />
+              <path d="m2.1 21.8 6.4-6.3" />
+              <path d="m19 5-7 7" />
+            </svg>
+            <p>
+              delivery in all paris <br />
+              in less than 30 minutes
+            </p>
+          </div>
+          <div class="box flex items-center justify-center gap-5">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="28"
+              height="28"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-van-icon lucide-van"
+            >
+              <path
+                d="M13 6v5a1 1 0 0 0 1 1h6.102a1 1 0 0 1 .712.298l.898.91a1 1 0 0 1 .288.702V17a1 1 0 0 1-1 1h-3"
+              />
+              <path
+                d="M5 18H3a1 1 0 0 1-1-1V8a2 2 0 0 1 2-2h12c1.1 0 2.1.8 2.4 1.8l1.176 4.2"
+              />
+              <path d="M9 18h5" />
+              <circle cx="16" cy="18" r="2" />
+              <circle cx="7" cy="18" r="2" />
+            </svg>
+            <p>
+              Free delivery <br />
+              from 29 euros
+            </p>
+          </div>
+          <div class="box flex items-center justify-center p-5">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="28"
+              height="28"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-utensils-crossed-icon lucide-utensils-crossed"
+            >
+              <path
+                d="m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8"
+              />
+              <path
+                d="M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0L15 15Zm0 0 7 7"
+              />
+              <path d="m2.1 21.8 6.4-6.3" />
+              <path d="m19 5-7 7" />
+            </svg>
+            <p>
+              Only fresh <br />
+              and French products
+            </p>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <h1 class="text-3xl pt-[100px] pl-[100px] pb-10">Restaurants</h1>
+
+      <div class="cards-main flex items-center justify-center gap-16">
+        <div class="card w-[296px] h-[300px] shadow-lg border-[2px]">
+          <img class="w-[296px] h-[184px] rounded-sm" src="ph1.jpg" alt="" />
+          <img class="w-[296px] h-[112px] rounded-md" src="ph11.jpg" alt="" />
+        </div>
+
+        <div class="card w-[296px] h-[300px] shadow-lg border-[2px]">
+          <img class="w-[296px] h-[184px] rounded-sm" src="ph2.jpg" alt="" />
+          <img class="w-[296px] h-[112px] rounded-md" src="ph22.jpg" alt="" />
+        </div>
+
+        <div class="card w-[296px] h-[300px] shadow-lg border-[2px]">
+          <img class="w-[296px] h-[184px] rounded-sm" src="ph3.jpg" alt="" />
+          <img class="w-[296px] h-[112px] rounded-md" src="ph33.jpg" alt="" />
+        </div>
+
+        <div class="card w-[296px] h-[300px] shadow-lg border-[2px]">
+          <img class="w-[296px] h-[184px] rounded-sm" src="ph4.jpg" alt="" />
+          <img class="w-[296px] h-[112px] rounded-md" src="ph44.jpg" alt="" />
+        </div>
+      </div>
+
+      <div
+        class="near h-[300px] bg-blue-200 flex items-center justify-around mt-[100px]"
+      >
+        <div class="left-near">
+          <h1 class="text-3xl pb-10">Your nearest restaurants</h1>
+          <p class="text-xl">
+            Each kitchen works with its own delivery area <br />
+            to deliver food to you as soon as possible
+          </p>
+        </div>
+        <div class="rright-near flex items-center gap-5 w-[400px]">
+          <div
+            class="flex items-center border-[1px] w-[300px] p-3 gap-5 bg-white"
+          >
+            <img class="w-10" src="images.png" alt="" />
+            <h1 class="text-xl">Enter delivery address</h1>
+          </div>
+          <button class="bg-yellow-400 text-white rounded-sm p-5">Send</button>
+        </div>
+      </div>
+
+      <div class="mainnn flex items-center justify-between p-[100px]">
+        <h1 class="text-3xl">Specialities</h1>
+        <button class="bg-gray-400 text-gray-500 p-3 text-center rounded-md">
+          show all
+        </button>
+      </div>
+
+      <div class="cradsss flex items-center justify-center p-[100px] gap-10">
+        <div class="w-[170px] h-[200px] shadow-lg">
+          <img src="burgerrr.jpg" alt="">
+          <h1 class="text-center">Bagel</h1>
+        </div>
+        <div class="w-[170px] h-[200px] shadow-lg">
+          <img src="fish.jpg" alt="">
+          <h1 class="text-center">Burger</h1>
+        </div>
+        <div class="w-[170px] h-[200px] shadow-lg">
+          <img src="chicken.webp" alt="">
+          <h1 class="text-center">Chicken</h1>
+        </div>
+        <div class="w-[170px] h-[200px] shadow-lg">
+          <img src="ramen.png" alt="">
+          <h1 class="text-center">Fish</h1>
+        </div>
+        <div class="w-[170px] h-[200px] shadow-lg">
+          <img src="salad.png" alt="">
+          <h1 class="text-center">Fish’Chips</h1>
+        </div>
+        <div class="w-[170px] h-[200px] shadow-lg">
+          <img src="pasta.png" alt="">
+          <h1 class="text-center">Salads  </h1>
+        </div>
+        <div class="w-[170px] h-[200px] shadow-lg">
+          <img src="pizza.png" alt="">
+          <h1 class="text-center">Pizza</h1>
+        </div>
+        <div class="w-[170px] h-[200px] shadow-lg">
+          <img src="salaaaa.png" alt="">
+          <h1 class="text-center">Pasta</h1>
+        </div>
+      </div>
+
+      <div class="imgg">
+        <img src="USP.png" alt="" />
+      </div>
+      <div class="location flex items-center justify-center p-10">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d533433.4875815853!2d63.14669949345345!3d42.79522592164982!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sru!2s!4v1779290372769!5m2!1sru!2s"
+          width="1300"
+          height="600"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+
+
+<div class="last">
+  <h1 class="text-3xl pt-[100px] pl-[100px] pb-10">#YellowKitchens <span class="text-gray-500"> in instagram</span></h1>
+</div>
+
+
+<div class="imagess flex items-center justify-center gap-[50px]">
+  <img class="rounded-md w-[300px]" src="Rectangle 10.png" alt="">
+  <img class="rounded-md w-[300px]" src="Rectangle 11.png" alt="">
+  <img class="rounded-md w-[300px]" src="Rectangle 12.png" alt="">
+  <img class="rounded-md w-[300px]" src="Rectangle 13 (1).png" alt="">
+</div>
+    </main>
+
+    <footer class="bg-[#3F4255] h-[500px] w-[100%] mt-[100px] p-[70px]">
+<div class="flex justify-center gap-[100px]">
+  <div class="left-f">
+    <span class="text-black bg-[#FFE145] text-2xl">yellow</span> kitchen
+    <div class="w-[300px] bg-gray-600 h-[3px] mt-[30px]"></div>
+    <div class="flex items-center gap-10 mt-[30px]">
+      <img src="app-img1-1.png" alt="">
+      <img src="app-img2-1.png" alt="">
+    </div>
+   </div>
+   <div class="right-f flex items-center justify-center gap-16">
+    <div class="stable text-white">
+      <h1 class="text-2xl pb-5 pl-5">About us</h1>
+      <p class="p-2 pl-5">Concept</p>
+      <p class="p-2 pl-5">Franchise</p>
+      <p class="p-2 pl-5">Business</p>
+      <p class="p-2 pl-5">Restaurant signup</p>
+      <p class="p-2 pl-5">For Investors</p>
+    </div>
+    <div class="stable text-white">
+      <h1 class="text-2xl pb-5 pl-5">Get help</h1>
+      <p class="p-2 pl-5">Read FAQs</p>
+      <p class="p-2 pl-5">Restaurants</p>
+      <p class="p-2 pl-5">Specialities</p>
+      <p class="p-2 pl-5">Sign up to deliver</p>
+      <p class="p-2 pl-5">English</p>
+    </div>
+    <div class="stable text-white">
+      <h1 class="text-2xl pb-5 pl-5">Contact us</h1>
+      <p class="p-2 pl-5">Yellow kitchen Paris 11</p>
+      <p class="p-2 pl-5">69 avenue de la Republique 75011 <br> Paris</p>
+      <p class="p-2 pl-5">0800 111 126</p>
+      <p class="p-2 pl-5">contact@yellowkitchens.com</p>
+    </div>
+
+   </div>
+</div>
+   <div class="icons mt-[120px] flex items-center justify-center">
+    <img src="Group 22.png" alt="">
+   </div>
+    </footer>
+  </body>
+</html>
